@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Auditorías</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Registro de Auditorías</h1>
+    </header>
+    <main>
+        <form id="audit-form">
+            <label for="auditor-name">Nombre del Auditor:</label>
+            <input type="text" id="auditor-name" name="auditor-name" required>
+            <label for="audit-date">Fecha de la Auditoría:</label>
+            <input type="date" id="audit-date" name="audit-date" required>
+            <label for="audit-details">Detalles de la Auditoría:</label>
+            <textarea id="audit-details" name="audit-details" required></textarea>
+            <button type="submit">Registrar Auditoría</button>
+        </form>
+        <div id="audit-list">
+            <h2>Auditorías Registradas</h2>
+            <ul>
+                <!-- List of audits will be dynamically appended here -->
+            </ul>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
